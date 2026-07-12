@@ -18,7 +18,7 @@ React (Redux Toolkit)  <--HTTP/JSON-->  FastAPI  -->  LangGraph agent  -->  Groq
 2. Frontend POSTs `{ message, current_state }` to `POST /chat`.
 3. The LangGraph agent classifies intent (`classify_intent` node) and routes to one
    of 5 tool nodes.
-4. Each tool calls the Groq LLM (`gemma2-9b-it`) to do the actual extraction/reasoning
+4. Each tool calls the Groq LLM (`openai/gpt-oss-20b`) to do the actual extraction/reasoning
    and returns a **partial JSON patch** — only the fields that should change.
 5. FastAPI returns `{ agent_reply, state_patch, tool_used }`.
 6. Frontend dispatches `applyPatch(state_patch)` to Redux, which merges it into the
