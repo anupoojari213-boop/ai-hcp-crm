@@ -81,5 +81,5 @@ Type into the chat panel:
 - Frontend: React + Redux Toolkit, Google Inter font
 - Backend: FastAPI
 - AI Agent: LangGraph
-- LLM: Groq (`gemma2-9b-it`, `llama-3.3-70b-versatile` as an alternative)
+- LLM: Groq (`openai/gpt-oss-20b`). Note: the assignment originally specified `gemma2-9b-it`, but Groq deprecated this model in August 2025, and its suggested replacement `llama-3.1-8b-instant` was also later deprecated. `openai/gpt-oss-20b` is Groq's current active recommendation with equivalent fast-inference characteristics.
 - DB: PostgreSQL (SQLAlchemy)
